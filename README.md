@@ -49,7 +49,7 @@ jupyter notebook CORONAVIRUS.ipynb
 Keep the CSV in the same folder as the notebook.
 
 ## 👤 Author
-**Your Name**, BTech CSE (AI/ML)
+Baldeep Singh, BTech CSE (AI/ML)
 [LinkedIn](https://linkedin.com/in/your-profile)
 
 ⭐ If you found this useful, consider giving the repo a star!
